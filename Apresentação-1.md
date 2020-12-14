@@ -4,20 +4,20 @@ Este projeto baseia-se numa aplicação Android que faz entregas ao domicílio d
 A aplicação irá ser utilizada por várias pessoas classificada por um tipo , ou seja, vamos ter 4 utilizadores diferentes, a empra, o cliente, o entregador e o admin. 
 
 # Tecnologias a Utilizar?...
-. Visual Studio Code
-. Linguagens: nodejs , react?
-. Github: github pages,
-		 github ptojects,
-		 github actions
-		 branches
-. SQLite
+* . Visual Studio Code
+* . Linguagens: nodejs , react?
+* . Github: github pages,
+* 		 github ptojects,
+* 		 github actions
+* 		 branches
+* . SQLite
 
 # Divisão do projeto
 
 Iremos utilizar o github projects para dividir tarefas entre nós e ter noção do trabalho já realizado e por realizar.
-. Design
-. Api
-. Criação de um repositorio, projects, action, pages
+* . Design
+* . Api
+* . Criação de um repositorio, projects, action, pages
 
 # Objetivos do Projeto
 
@@ -79,8 +79,7 @@ Quanto a adesão de restaurantes na plataforma, apenas os utilizadores do tipo e
 * Email
 * Telemóvel
 
-
-##Encomendas
+## Encomendas
 Quanto as encomendas surgiu uma questão sobre qual o utilizador que pode realizar uma encomenda? 
 Se um entregador, estiver a trabalhar pode realizar o pedido?
 
